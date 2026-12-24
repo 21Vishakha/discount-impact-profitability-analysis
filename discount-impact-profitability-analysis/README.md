@@ -147,9 +147,4 @@ The full queries are in [`sql/superstore_analysis.sql`](sql/superstore_analysis.
 3. Run the queries in `sql/superstore_analysis.sql`.
 4. Open `powerbi/superstore_dashboard.pbix` in Power BI Desktop (the data is embedded, so no database connection is needed).
 
----
 
-## About Me
-
-**Vishakha Saraf**, B.Tech student in Electronics and Telecommunication, aspiring data analyst.
-GitHub: [21Vishakha](https://github.com/21Vishakha) · LinkedIn: *(add your link)*
