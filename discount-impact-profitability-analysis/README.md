@@ -92,7 +92,7 @@ DAX measures (`CALCULATE`, `SUMX`, `DIVIDE`), custom columns, conditional format
 
 ## The 9 SQL Questions
 
-The full queries are in [`sql/superstore_analysis.sql`](sql/superstore_analysis.sql).
+The full queries are in [`superstore_analysis.sql`](superstore_analysis.sql).
 
 1. Sales, profit and margin by year
 2. Profit by sub-category
